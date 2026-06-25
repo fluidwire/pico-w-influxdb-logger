@@ -1,0 +1,20 @@
+// config.h.example - copy this file to config.h and fill in your own values.
+// config.h is .gitignore'd so your secrets never leave your machine.
+
+#pragma once
+
+// --- WiFi -------------------------------------------------------------------
+#define WIFI_SSID      "your-wifi-ssid"
+#define WIFI_PASSWORD  "your-wifi-password"
+
+// --- InfluxDB 2.x -----------------------------------------------------------
+// INFLUX_HOST is the server IP or hostname, no "http://" (e.g. 192.168.1.50).
+// INFLUX_PORT is usually 8086. Create an API token with write access to the
+// bucket in the InfluxDB UI (Load Data -> API Tokens). ORG and BUCKET are the
+// names you set up there.
+#define INFLUX_HOST    "192.168.1.50"
+#define INFLUX_PORT    8086
+#define INFLUX_ORG     "your-org"
+#define INFLUX_BUCKET  "your-bucket"
+#define INFLUX_TOKEN   "your-influxdb-api-token"
+#define INFLUX_DEVICE  "pico-w-demo"
